@@ -1,0 +1,11 @@
+name: "Orkas"
+description: "The Orkas desktop workspace includes a PowerPoint maker that builds slides from project notes and source files, then exports an editable PPTX. A free desktop plan is available."
+source_url: "https://orkas.ai/agents/ppt-maker/?source=gh_everppt"
+category: "AI Presentation Makers"
+tags:
+  - "ai-powered"
+  - "desktop"
+  - "free-plan"
+icon_url: "https://orkas.ai/res/orkas.png"
+markdown: "## Details\n\nThe Orkas PowerPoint maker helps a desktop user turn project notes and supporting files into a slide deck. For a weekly update, keep the milestones and metric definitions in one project, check the resulting narrative against those inputs, then open the exported PPTX for final edits. The feature is part of Orkas on macOS and Windows.\n\n## Pricing\n\nFree desktop plan available. Optional hosted services and model usage can carry separate costs.\n\n## Links\n\n- PowerPoint maker: <https://orkas.ai/agents/ppt-maker/?source=gh_everppt>\n- Pricing: <https://orkas.ai/pricing/>\n"
+updated_at: "2026-12-09 04:44"
